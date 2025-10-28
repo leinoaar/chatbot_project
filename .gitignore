@@ -1,0 +1,28 @@
+# Python / venv
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+
+# Local data & vector store
+vectorstore/
+data/**/*
+!data/.gitkeep
+
+# Env & secrets
+.env
+.env.* 
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
